@@ -1,3 +1,4 @@
+import fetch from "node-fetch";
 import { HttpsProxyAgent } from "https-proxy-agent";
 
 export default async function handler(req, res) {
